@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Internship Task Manager",
+  "description": "A modern, scalable web application built for a frontend developer intern assignment. It features a responsive dashboard with authentication and full CRUD functionality for managing tasks, all built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
